@@ -565,6 +565,11 @@ static struct obs_source_info pango_source_info = {
 	.icon_type = OBS_ICON_TYPE_TEXT,
 };
 
+const char *obs_module_description(void)
+{
+    return "Text source using Pango for advanced text rendering.";
+}
+
 bool obs_module_load()
 {
 	obs_register_source(&pango_source_info);
